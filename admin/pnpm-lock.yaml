@@ -45,8 +45,8 @@ importers:
         specifier: ^13.9.0
         version: 13.9.0(vue@3.5.45(typescript@6.0.3))
       chatfaq-widget:
-        specifier: git+https://github.com/ChatFAQ/ChatFAQ.git#38f51dc00ccd4cab0c9cc6e67da5a027a532c277&path:/widget
-        version: https://codeload.github.com/ChatFAQ/ChatFAQ/tar.gz/38f51dc00ccd4cab0c9cc6e67da5a027a532c277#path:/widget
+        specifier: git+https://github.com/ChatFAQ/ChatFAQ.git#ba5060bd46bb38eec22d0b64b669414a351ea695&path:/widget
+        version: https://codeload.github.com/ChatFAQ/ChatFAQ/tar.gz/ba5060bd46bb38eec22d0b64b669414a351ea695#path:/widget
       defu:
         specifier: ^6.1.4
         version: 6.1.7
@@ -2061,8 +2061,8 @@ packages:
     resolution: {integrity: sha512-oKnbhFyRIXpUuez8iBMmyEa4nbj4IOQyuhc/wy9kY7/WVPcwIO9VA668Pu8RkO7+0G76SLROeyw9CpQ061i4mA==}
     engines: {node: '>=10'}
 
-  chatfaq-widget@https://codeload.github.com/ChatFAQ/ChatFAQ/tar.gz/38f51dc00ccd4cab0c9cc6e67da5a027a532c277#path:/widget:
-    resolution: {gitHosted: true, integrity: sha512-5Rw+uxYra5+ljMHTj0Iy4++gEFRlkrysCjscuz5avXiobZTILq1qjWrH8hbbnbfeAbEZW2VBYN1btj2acmTwDw==, path: /widget, tarball: https://codeload.github.com/ChatFAQ/ChatFAQ/tar.gz/38f51dc00ccd4cab0c9cc6e67da5a027a532c277}
+  chatfaq-widget@https://codeload.github.com/ChatFAQ/ChatFAQ/tar.gz/ba5060bd46bb38eec22d0b64b669414a351ea695#path:/widget:
+    resolution: {gitHosted: true, integrity: sha512-3yu4soIdUUzLQhszx3lxQFQw/EpeUNO0dYSvfPX23yaRUwPCGLr18O3SStQBctrdmhHXy2arnnwWpNm5NO7LGQ==, path: /widget, tarball: https://codeload.github.com/ChatFAQ/ChatFAQ/tar.gz/ba5060bd46bb38eec22d0b64b669414a351ea695}
     version: 0.2.19
 
   chokidar@4.0.3:
@@ -6520,7 +6520,7 @@ snapshots:
       ansi-styles: 4.3.0
       supports-color: 7.2.0
 
-  chatfaq-widget@https://codeload.github.com/ChatFAQ/ChatFAQ/tar.gz/38f51dc00ccd4cab0c9cc6e67da5a027a532c277#path:/widget:
+  chatfaq-widget@https://codeload.github.com/ChatFAQ/ChatFAQ/tar.gz/ba5060bd46bb38eec22d0b64b669414a351ea695#path:/widget:
     dependencies:
       highlight.js: 11.12.0
       markdown-it: 14.3.3

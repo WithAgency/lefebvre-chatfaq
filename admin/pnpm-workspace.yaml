@@ -1,6 +1,6 @@
 allowBuilds:
   '@parcel/watcher': true
-  'chatfaq-widget@https://codeload.github.com/ChatFAQ/ChatFAQ/tar.gz/38f51dc00ccd4cab0c9cc6e67da5a027a532c277#path:/widget': true
+  'chatfaq-widget@https://codeload.github.com/ChatFAQ/ChatFAQ/tar.gz/ba5060bd46bb38eec22d0b64b669414a351ea695#path:/widget': true
   esbuild: true
   plyr: false
   vue-demi: true
