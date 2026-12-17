@@ -103,6 +103,8 @@ services:
     container_name: chatfaq_widget
     depends_on:
       - back
+    environment:
+      API_URL: http://back:8000
     ports:
       - 3003:3000
     networks:
