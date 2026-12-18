@@ -31,7 +31,7 @@
         "@vuelidate/core": "2.0.x",
         "@vuelidate/validators": "2.0.x",
         "@vueuse/core": "^13.9.0",
-        "chatfaq-widget": "git+https://github.com/ChatFAQ/ChatFAQ.git#ba5060bd46bb38eec22d0b64b669414a351ea695&path:/widget",
+        "chatfaq-widget": "git+https://github.com/ChatFAQ/ChatFAQ.git#9dd1e50d40fa6983f033be71956ef8cc6b0143b0&path:/widget",
         "defu": "^6.1.4",
         "http-proxy-middleware": "^3.0.5",
         "jsdom": "27.0.x",
